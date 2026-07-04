@@ -4,11 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-<<<<<<< HEAD
     "start": "node server.js",
     "dev": "node server.js",
-=======
->>>>>>> aec26e57d65a8736c165760582b0250b62cb3eac
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
